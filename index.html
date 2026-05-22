@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  
+  <!-- SEO Best Practices -->
+  <title>Kushagra Patil | Data Analyst & AI/ML Developer Portfolio</title>
+  <meta name="description" content="Welcome to the premium cyber-neon portfolio of Kushagra Patil. Explore deep machine learning systems, Power BI telemetry visualizers, real-time computer vision networks, and interactive data timelines." />
+  <meta name="keywords" content="Kushagra Patil, Data Analyst, Machine Learning Engineer, Power BI, Computer Vision, YOLOv8, PyTorch, SQL, Python" />
+  <meta name="author" content="Kushagra Patil" />
+
+  <!-- Preconnect for fast fonts loading -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── CYBER BROADCAST LINE & MATRIX GRID ────────────────────────── -->
+  <div class="scanline-broadcast" id="scanlinesOverlay"></div>
+  <div class="matrix-grid-overlay" id="gridOverlay"></div>
+
+  <!-- ── HIGH-SPEED CURSOR TELEMETRY ───────────────────────────────── -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+  <canvas id="trail-canvas"></canvas>
+
+  <!-- ── SCROLL PROGRESS DEEP TELEMETRY ────────────────────────────── -->
+  <div id="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ── HUD FLOATING NAVIGATION BAR ───────────────────────────────── -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo" id="navLogo">KP<span>.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about"      class="nav-item">About</a></li>
+        <li><a href="#skills"     class="nav-item">Skills</a></li>
+        <li><a href="#experience" class="nav-item">Experience</a></li>
+        <li><a href="#projects"   class="nav-item">Projects</a></li>
+        <li><a href="#contact"    class="nav-item">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle Navigation Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Dropdown Navigation -->
+  <div class="mobile-nav" id="mobileNav">
+    <ul>
+      <li><a href="#about"      class="mob-link">About</a></li>
+      <li><a href="#skills"     class="mob-link">Skills</a></li>
+      <li><a href="#experience" class="mob-link">Experience</a></li>
+      <li><a href="#projects"   class="mob-link">Projects</a></li>
+      <li><a href="#contact"    class="mob-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ── SECTOR 0: DRIVER COCKPIT HERO ──────────────────────────────── -->
+  <section id="hero">
+    <!-- Magnetic mesh background canvas -->
+    <canvas id="hero-canvas"></canvas>
+    
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1" id="ambientRed"></div>
+      <div class="shape shape-2" id="ambientBlue"></div>
+    </div>
+
+    <div class="hero-layout">
+      <div class="hero-content">
+        <div class="hero-badge reveal-hero" id="heroBadge">
+          <span class="badge-dot"></span>
+          ACTIVE ENGINE STATE: STABLE
+        </div>
+        <h1 class="hero-name reveal-hero" id="heroName">
+          Kushagra Patil
+        </h1>
+        <p class="hero-role reveal-hero">
+          <span id="typedRole"></span><span class="cursor-blink">|</span>
+        </p>
+        <p class="hero-bio reveal-hero" id="heroBio">
+          Deep Data Analyst &amp; AI/ML Developer specializing in high-speed vision pipelines, Power BI interactive telemetry, custom CNN architectures, and predictive analytics pipelines.
+        </p>
+        <div class="hero-cta reveal-hero" id="heroCta">
+          <a href="#projects" class="btn btn-primary" id="btnProjects">
+            <span class="btn-inner">View Telemetry</span>
+          </a>
+          <a href="#contact" class="btn btn-outline" id="btnContact">
+            <span class="btn-inner">Paddock Link</span>
+          </a>
+        </div>
+        
+        <!-- Dashboard Telemetry Stats Counters -->
+        <div class="hero-stats reveal-hero" id="heroStats">
+          <div class="stat-item">
+            <div class="stat-val-wrap">
+              <span class="stat-num" data-target="3">0</span>
+              <span class="stat-suffix">+</span>
+            </div>
+            <span class="stat-label">Years Experience</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <div class="stat-val-wrap">
+              <span class="stat-num" data-target="15">0</span>
+              <span class="stat-suffix">+</span>
+            </div>
+            <span class="stat-label">Projects Built</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <div class="stat-val-wrap">
+              <span class="stat-num" data-target="98">0</span>
+              <span class="stat-suffix">%</span>
+            </div>
+            <span class="stat-label">ML Precision</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Float Visual Avatar HUD Dashboard -->
+      <div class="hero-visual reveal-hero" id="heroVisual">
+        <div class="avatar-card hud-panel hud-corners" id="avatarCard">
+          <div class="card-glow" id="avatarGlow"></div>
+          <div class="avatar-circle">
+            <div class="avatar-ring ring-1"></div>
+            <div class="avatar-ring ring-2"></div>
+            <div class="avatar-initials">KP</div>
+          </div>
+          <div class="avatar-badge-wrap">
+            <div class="avatar-badge">
+              <span class="avail-dot"></span>DRIVE STATE: READY
+            </div>
+          </div>
+          <div class="floating-tags">
+            <span class="tag">Python</span>
+            <span class="tag">ML / AI</span>
+            <span class="tag">Power BI</span>
+            <span class="tag">YOLOv8</span>
+            <span class="tag">SQL</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mouse Scroll Down indicator -->
+    <a href="#about" class="scroll-down" id="scrollIndicator" aria-label="Drive to Sector 1">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+    </a>
+  </section>
+
+  <!-- ── SECTOR 1: DATA PROFILE (ABOUT) ────────────────────────────── -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header reveal" id="aboutHeader">
+        <span class="section-tag">Sector 01 // Driver Profile</span>
+        <h2 class="section-title">Who Is Kushagra?</h2>
+        <div class="title-underline"></div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal" id="aboutText">
+          <p>I'm a <strong>Data Analyst and AI/ML Developer</strong> with 3+ years of experience turning complex, high-frequency datasets into clear intelligence models and highly interactive visualization grids.</p>
+          <p>My tech stack spans the full data racing telemetry cycle — from raw SQL warehouses and high-performance Python pipelines down to advanced real-time computer vision deployments at the edge.</p>
+          <p>I specialize at the intersection of <em>analytics</em> and <em>artificial intelligence</em>, utilizing custom YOLOv8, PyTorch neural nets, and visual dashboards to optimize business telemetry and performance.</p>
+          
+          <div class="info-grid" id="infoGrid">
+            <div class="info-row"><span class="info-lbl">Location</span><span class="info-val">India</span></div>
+            <div class="info-row"><span class="info-lbl">Focus</span><span class="info-val">AI/ML &amp; BI telemetry</span></div>
+            <div class="info-row"><span class="info-lbl">Race Pace</span><span class="info-val">3+ Years XP</span></div>
+            <div class="info-row"><span class="info-lbl">Status</span><span class="info-val"><span class="open-badge">OPEN TO OFFERS</span></span></div>
+          </div>
+        </div>
+
+        <div class="about-cards" id="aboutCards">
+          <div class="about-card hud-panel hud-corners hover-hud reveal">
+            <div class="ac-icon">🎓</div>
+            <div class="about-card-body">
+              <h3>Academic Background</h3>
+              <p>B.Tech in Computer Science — specialization in Data Science &amp; Machine Learning models.</p>
+            </div>
+          </div>
+          <div class="about-card hud-panel hud-corners hover-hud reveal">
+            <div class="ac-icon">🤖</div>
+            <div class="about-card-body">
+              <h3>Artificial Intelligence</h3>
+              <p>Deployment of high-performance CNN classifiers, custom YOLOv8 vision triggers, and optimized NLP networks.</p>
+            </div>
+          </div>
+          <div class="about-card hud-panel hud-corners hover-hud reveal">
+            <div class="ac-icon">📊</div>
+            <div class="about-card-body">
+              <h3>Business Telemetry</h3>
+              <p>Architected 15+ complex Power BI dashboards featuring streaming database connectors and pipeline automation.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SECTOR 2: DATA INTEGRATION (SKILLS) ────────────────────────── -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal" id="skillsHeader">
+        <span class="section-tag">Sector 02 // Core Systems</span>
+        <h2 class="section-title">Engine Calibration</h2>
+        <div class="title-underline"></div>
+      </div>
+
+      <div class="skills-grid" id="skillsGrid">
+        <!-- Programming skills -->
+        <div class="skill-category hud-panel hud-corners hover-hud reveal">
+          <h3 class="skill-cat-title">Programming Telemetry</h3>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="sb-meta">
+                <span class="sb-name">Python</span>
+                <span class="sb-pct">95%</span>
+              </div>
+              <div class="sb-track">
+                <div class="sb-fill" style="width: 95%;"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="sb-meta">
+                <span class="sb-name">SQL Database</span>
+                <span class="sb-pct">82%</span>
+              </div>
+              <div class="sb-track">
+                <div class="sb-fill" style="width: 82%;"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="sb-meta">
+                <span class="sb-name">JavaScript Core</span>
+                <span class="sb-pct">70%</span>
+              </div>
+              <div class="sb-track">
+                <div class="sb-fill" style="width: 70%;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ML skills -->
+        <div class="skill-category hud-panel hud-corners hover-hud reveal">
+          <h3 class="skill-cat-title">AI &amp; Neural Layers</h3>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="sb-meta">
+                <span class="sb-name">PyTorch / TensorFlow</span>
+                <span class="sb-pct">92%</span>
+              </div>
+              <div class="sb-track">
+                <div class="sb-fill blue" style="width: 92%;"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="sb-meta">
+                <span class="sb-name">YOLOv8 / Computer Vision</span>
+                <span class="sb-pct">90%</span>
+              </div>
+              <div class="sb-track">
+                <div class="sb-fill blue" style="width: 90%;"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="sb-meta">
+                <span class="sb-name">Scikit-Learn Regression</span>
+                <span class="sb-pct">88%</span>
+              </div>
+              <div class="sb-track">
+                <div class="sb-fill blue" style="width: 88%;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- BI analytics -->
+        <div class="skill-category hud-panel hud-corners hover-hud reveal">
+          <h3 class="skill-cat-title">Analytics &amp; Dashboards</h3>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="sb-meta">
+                <span class="sb-name">Power BI (DAX / M Query)</span>
+                <span class="sb-pct">94%</span>
+              </div>
+              <div class="sb-track">
+                <div class="sb-fill green" style="width: 94%;"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="sb-meta">
+                <span class="sb-name">Tableau Visualizer</span>
+                <span class="sb-pct">80%</span>
+              </div>
+              <div class="sb-track">
+                <div class="sb-fill green" style="width: 80%;"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="sb-meta">
+                <span class="sb-name">Streamlit Application</span>
+                <span class="sb-pct">85%</span>
+              </div>
+              <div class="sb-track">
+                <div class="sb-fill green" style="width: 85%;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tools pills -->
+        <div class="skill-category hud-panel hud-corners hover-hud reveal">
+          <h3 class="skill-cat-title">Telemetry Systems</h3>
+          <div class="tech-pills">
+            <span class="pill">AWS Cloud</span>
+            <span class="pill">Docker Containers</span>
+            <span class="pill">Git Engine</span>
+            <span class="pill">FastAPI Routing</span>
+            <span class="pill">Pandas Dataframe</span>
+            <span class="pill">NumPy Operations</span>
+            <span class="pill">CUDA Core</span>
+            <span class="pill">TensorRT Acceleration</span>
+            <span class="pill">Jupyter Labs</span>
+            <span class="pill">Prophet Analytics</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SECTOR 3: WINDING TRACK (EXPERIENCE) ──────────────────────── -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-header reveal" id="experienceHeader">
+        <span class="section-tag">Sector 03 // Career Lap Chronology</span>
+        <h2 class="section-title">Winding Track</h2>
+        <div class="title-underline"></div>
+      </div>
+
+      <div class="timeline" id="careerTimeline">
+        
+        <!-- Experience Item 1 -->
+        <div class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-card hud-panel hud-corners hover-hud">
+            <div class="tl-header">
+              <div>
+                <h3 class="tl-role">AI &amp; Machine Learning Developer</h3>
+                <p class="tl-company">Cognitive Systems Lab</p>
+              </div>
+              <span class="tl-date">2024 – PRESENT</span>
+            </div>
+            <ul class="tl-bullets">
+              <li>Trained and calibrated custom YOLOv8 edge object recognition systems for micro-hardware deployment.</li>
+              <li>Engineered semantic tabular layout parse systems mapping structures with a raw precision score of 96%.</li>
+              <li>Accelerated vision computation graphs using Nvidia TensorRT pipelines, slashing processing delays below 10ms.</li>
+            </ul>
+            <div class="tl-tags">
+              <span>YOLOv8</span><span>PyTorch</span><span>TensorRT</span><span>AWS Core</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experience Item 2 -->
+        <div class="tl-item reveal">
+          <div class="tl-dot tl-dot-blue"></div>
+          <div class="tl-card hud-panel hud-corners hover-hud">
+            <div class="tl-header">
+              <div>
+                <h3 class="tl-role">Business Intelligence Associate</h3>
+                <p class="tl-company">Enterprise Analytics Corp</p>
+              </div>
+              <span class="tl-date">2022 – 2024</span>
+            </div>
+            <ul class="tl-bullets">
+              <li>Developed visual telemetry dashboards inside Power BI connecting real-time server streams.</li>
+              <li>Optimized warehouse pipeline loads using custom automated scripting, reducing latency grids by 90%.</li>
+              <li>Built time-series forecasting trackers to clear warehouse distribution log blockages ahead of schedule.</li>
+            </ul>
+            <div class="tl-tags">
+              <span>Power BI</span><span>SQL Core</span><span>Data Pipeline</span><span>Python</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experience Item 3 -->
+        <div class="tl-item reveal">
+          <div class="tl-dot tl-dot-gray"></div>
+          <div class="tl-card hud-panel hud-corners hover-hud">
+            <div class="tl-header">
+              <div>
+                <h3 class="tl-role">Data Analyst Intern</h3>
+                <p class="tl-company">High-Tech Solutions</p>
+              </div>
+              <span class="tl-date">2021 – 2022</span>
+            </div>
+            <ul class="tl-bullets">
+              <li>Automated scraping loops to gather multi-source dynamic pricing indices.</li>
+              <li>Engineered SQL filters to clean database queries, resulting in 25% faster reporting responses.</li>
+              <li>Delivered weekly KPI telemetry briefs to dashboard stakeholders.</li>
+            </ul>
+            <div class="tl-tags">
+              <span>Python Engine</span><span>SQL Filters</span><span>Pandas Data</span><span>Advanced Excel</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SECTOR 4: GARAGE DISPLAY (PROJECTS) ────────────────────────── -->
+  <section id="projects" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal" id="projectsHeader">
+        <span class="section-tag">Sector 04 // Interactive Garage</span>
+        <h2 class="section-title">Telemetry Showcases</h2>
+        <div class="title-underline"></div>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+        
+        <!-- Project 1 -->
+        <div class="project-card reveal" data-tilt>
+          <div class="project-img pi-vision">
+            <div class="pi-icon">👁️</div>
+            <div class="pi-overlay"></div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="project-tag">Computer Vision</span>
+              <span class="project-year">2024</span>
+            </div>
+            <h3 class="project-title">AI Object Detection</h3>
+            <p class="project-desc">Deploying multi-node tracking networks for high-frequency video streams. Calibrated custom YOLOv8 model reaching a blistering 120 FPS speed backed by CUDA acceleration cores at a premium 96.4% map evaluation.</p>
+            <div class="project-tech">
+              <span>YOLOv8</span><span>OpenCV</span><span>PyTorch</span><span>CUDA Engine</span>
+            </div>
+            <a href="#" class="proj-btn" id="projBtn1">Stream Telemetry <span class="arrow">→</span></a>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card reveal" data-tilt>
+          <div class="project-img pi-ocr">
+            <div class="pi-icon">📄</div>
+            <div class="pi-overlay"></div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="project-tag">NLP / OCR</span>
+              <span class="project-year">2023</span>
+            </div>
+            <h3 class="project-title">OCR Extraction Engine</h3>
+            <p class="project-desc">High-precision layout classification mapping using PyTorch neural weights. Structured custom LayoutLM models and Tesseract pipelines that translate high-volume raw documents into normalized data arrays with 98% accuracy.</p>
+            <div class="project-tech">
+              <span>LayoutLM</span><span>Tesseract</span><span>FastAPI Core</span><span>Python Logic</span>
+            </div>
+            <a href="#" class="proj-btn" id="projBtn2">Stream Telemetry <span class="arrow">→</span></a>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card reveal" data-tilt>
+          <div class="project-img pi-stock">
+            <div class="pi-icon">📈</div>
+            <div class="pi-overlay"></div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="project-tag">Time Series</span>
+              <span class="project-year">2023</span>
+            </div>
+            <h3 class="project-title">Predictive Forecast Dashboard</h3>
+            <p class="project-desc">A deep analytics forecast dashboard built to monitor stock pricing indices. Configured automated Prophet algorithms connecting to Live Power BI visuals inside a responsive Streamlit layout.</p>
+            <div class="project-tech">
+              <span>Prophet</span><span>Streamlit</span><span>Pandas Grid</span><span>Power BI</span>
+            </div>
+            <a href="#" class="proj-btn" id="projBtn3">Stream Telemetry <span class="arrow">→</span></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SECTOR 5: PIT STOP (CONTACT) ──────────────────────────────── -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header reveal" id="contactHeader">
+        <span class="section-tag">Sector 05 // Paddock Access</span>
+        <h2 class="section-title">Grid Communications</h2>
+        <div class="title-underline"></div>
+        <p class="section-subtitle">Need a telemetry audit or looking to hire a high-speed systems engineer? Initialize connection below.</p>
+      </div>
+
+      <div class="contact-grid" id="contactGrid">
+        <div class="contact-info reveal">
+          <div class="ci-card hud-panel hud-corners hover-hud">
+            <div class="ci-icon">📧</div>
+            <div>
+              <p class="ci-label">PADDOCK EMAIL</p>
+              <a href="mailto:kushagra@example.com" class="ci-value">kushagra@example.com</a>
+            </div>
+          </div>
+          <div class="ci-card hud-panel hud-corners hover-hud">
+            <div class="ci-icon">💼</div>
+            <div>
+              <p class="ci-label">LINKEDIN LINK</p>
+              <a href="#" class="ci-value">linkedin.com/in/kushagrapatil</a>
+            </div>
+          </div>
+          <div class="ci-card hud-panel hud-corners hover-hud">
+            <div class="ci-icon">💻</div>
+            <div>
+              <p class="ci-label">GITHUB TERMINAL</p>
+              <a href="#" class="ci-value">github.com/kushagrapatil</a>
+            </div>
+          </div>
+          <div class="availability-box">
+            <span class="avail-dot"></span>
+            <p>Ready to deploy on-site or remote.</p>
+          </div>
+        </div>
+
+        <form class="contact-form hud-panel hud-corners-red reveal" id="contactForm" novalidate>
+          <div class="card-glow" id="formGlow"></div>
+          <div class="form-group">
+            <label for="fname">Diver Callsign (Name)</label>
+            <div class="input-wrap">
+              <input type="text" id="fname" name="name" placeholder="John Doe" required />
+              <div class="input-bar"></div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="femail">Network Address (Email)</label>
+            <div class="input-wrap">
+              <input type="email" id="femail" name="email" placeholder="john@example.com" required />
+              <div class="input-bar"></div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="fmessage">Telemetry Transmission (Message)</label>
+            <div class="input-wrap">
+              <textarea id="fmessage" name="message" rows="5" placeholder="Specify your systems engineering needs..." required></textarea>
+              <div class="input-bar"></div>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+            <span class="btn-inner">Send Transmission →</span>
+          </button>
+          <p class="form-success hidden" id="formSuccess">✔ SIGNAL ROUTED: Transmission successfully dispatched to Kushagra's cockpit.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PADDOCK BROADCAST FOOTER ──────────────────────────────────── -->
+  <footer>
+    <div class="container footer-inner">
+      <p class="footer-logo">KP<span>.</span></p>
+      <p class="footer-copy">© 2026 KUSHAGRA PATIL // ENGINEERED FOR ADRENALINE &amp; PRECISION.</p>
+      <a href="#hero" class="footer-top" id="backToTop">Cocpkit Top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
